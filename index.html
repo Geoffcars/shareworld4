@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShareWorld Foundation</title>
+    <style>
+        /* Color scheme from logo */
+        :root {
+            --primary-dark-blue: #0d4268;
+            --secondary-green: #4e992a;
+            --accent-orange: #ec8b12;
+            --light-blue: #bbdbd8;
+            --blue: #279bd0;
+            --white: #ffffff;
+            --gray: #f8f9fa;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--primary-dark-blue);
+            background-color: var(--gray);
+        }
+
+        header {
+            background-color: var(--primary-dark-blue);
+            color: var(--white);
+            padding: 10px 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-orange);
+        }
+
+        section {
+            padding: 60px 20px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        #home {
+            padding-top: 80px;
+            text-align: center;
+        }
+
+        .hero img {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        .founder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .founder img {
+            width: 200px;
+            height: auto;
+            border-radius: 50%;
+            margin-right: 20px;
+        }
+
+        .map {
+            text-align: center;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 450px;
+            border: 0;
+        }
+
+        .programs-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .program {
+            background-color: var(--white);
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+
+        .success-stories {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .story {
+            background-color: var(--white);
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+        }
+
+        .story img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .blog-posts {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .blog-post {
+            background-color: var(--white);
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+
+        .blog-post img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        input, textarea {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid var(--primary-dark-blue);
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: var(--secondary-green);
+            color: var(--white);
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: var(--accent-orange);
+        }
+
+        .donate-buttons {
+            text-align: center;
+        }
+
+        .donate-buttons form {
+            display: inline-block;
+        }
+
+        .mpesa {
+            margin: 20px 0;
+        }
+
+        footer {
+            background-color: var(--primary-dark-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .founder {
+                flex-direction: column;
+            }
+
+            .founder img {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+
+            .map iframe {
+                height: 300px;
+            }
+
+            .program, .story, .blog-post {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#success">Success</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+                <li><a href="#accountability">Accountability</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#donate">Donate</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero">
+            <img src="images/hero.jpg" alt="Hero Image">
+        </div>
+        <h1>ShareWorld Foundation</h1>
+        <h2>Vision</h2>
+        <p>To create a world where everyone has access to basic needs and opportunities for growth.</p>
+        <h2>Mission</h2>
+        <p>To empower communities through sustainable programs that address poverty, education, health, and environment.</p>
+        <h2>About Us</h2>
+        <div class="founder">
+            <img src="images/Founder.png" alt="Founder G.B Onchiri">
+            <div>
+                <p>ShareWorld Foundation was founded on January 2, 2024, by G.B Onchiri. G.B grew up in the slums and now holds a BSc and MSc in Biochemistry. He is a businessman in Nairobi and a Medical sales representative, passionate about changing society.</p>
+            </div>
+        </div>
+        <h2>Where We Work</h2>
+        <p>Headquarters in Kayole, Nairobi, Kenya.</p>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.707!2d36.9191296!3d-1.3097864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f94e0b0f58a63%3A0x4e5e9e5c8e0a3f5!2sKayole%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1704374022092!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <section id="programs">
+        <h1>Our Programs</h1>
+        <div class="programs-list">
+            <div class="program">
+                <h3>Medical Camps</h3>
+                <p>Providing medical services for poor children and adults in the society.</p>
+            </div>
+            <div class="program">
+                <h3>Planting Trees</h3>
+                <p>Initiatives to plant trees and improve the environment.</p>
+            </div>
+            <div class="program">
+                <h3>Cleaning the Environment</h3>
+                <p>Community clean-up drives to maintain hygiene and sustainability.</p>
+            </div>
+            <div class="program">
+                <h3>Food Drives</h3>
+                <p>Feeding the hungry through organized food distribution.</p>
+            </div>
+            <div class="program">
+                <h3>Raising School Fees</h3>
+                <p>Supporting less fortunate children with education fees.</p>
+            </div>
+            <div class="program">
+                <h3>Providing Shelter</h3>
+                <p>Helping the homeless find shelter and stability.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="success">
+        <h1>Success Stories</h1>
+        <div class="success-stories">
+            <div class="story">
+                <img src="images/Success 1.jpg" alt="Success Story 1">
+                <h3>Empowering Children in Slums</h3>
+                <p>We provided educational support and basic needs to over 100 children in Kayole slums, helping them attend school regularly.</p>
+            </div>
+            <div class="story">
+                <img src="images/Success 2.jpg" alt="Success Story 2">
+                <h3>Feeding the Homeless</h3>
+                <p>Our food drive reached 200 homeless individuals, providing nutritious meals and hope for a better future.</p>
+            </div>
+            <div class="story">
+                <img src="images/Success 3.jpg" alt="Success Story 3">
+                <h3>Community Health Initiative</h3>
+                <p>Conducted health camps that screened and treated 150 adults and children for various ailments.</p>
+            </div>
+            <div class="story">
+                <img src="images/Success 4.jpg" alt="Success Story 4">
+                <h3>Environmental Restoration</h3>
+                <p>Planted 300 trees in local areas, contributing to greener communities and educating youth on sustainability.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog">
+        <h1>Blog</h1>
+        <div class="blog-posts">
+            <div class="blog-post">
+                <h3>Mazingira Day Tree Planting - October 10, 2024</h3>
+                <img src="images/Tree 1.jpg" alt="Tree Planting 1">
+                <img src="images/Tree 2 .jpg" alt="Tree Planting 2">
+                <p>On Mazingira Day, we organized a massive tree planting event where volunteers planted 500 trees in Nairobi areas to combat climate change.</p>
+            </div>
+            <div class="blog-post">
+                <h3>Medical Camps for Children - November 13, 2024</h3>
+                <img src="images/Medical.jpg" alt="Medical Camp">
+                <p>We ran eye checkup camps for children, providing free examinations and glasses to those in need, impacting over 50 kids.</p>
+            </div>
+            <div class="blog-post">
+                <h3>Food Drive in Kayole</h3>
+                <img src="images/Food 1.jpg" alt="Food Drive">
+                <p>We bought and distributed food and supplies to children in Kayole, ensuring they have meals and basic necessities.</p>
+            </div>
+            <div class="blog-post">
+                <h3>Partnerships for Medical Services</h3>
+                <img src="images/Partners.jpg" alt="Partners">
+                <p>We partnered with various organizations to deliver essential medical services to the society, enhancing our reach and impact.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter">
+        <h1>Newsletter</h1>
+        <p>Subscribe to receive updates on our activities and impact.</p>
+        <form action="#" method="post">
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <section id="accountability">
+        <h1>Accountability</h1>
+        <p>Last year, we spent KSH 1,000,000 on our activities. Here's the breakdown:</p>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr><th>Activity</th><th>Amount (KSH)</th></tr>
+            <tr><td>Medical Camps</td><td>300,000</td></tr>
+            <tr><td>Tree Planting</td><td>150,000</td></tr>
+            <tr><td>Environment Cleaning</td><td>100,000</td></tr>
+            <tr><td>Food Drives</td><td>200,000</td></tr>
+            <tr><td>Raising School Fees</td><td>150,000</td></tr>
+            <tr><td>Providing Shelter</td><td>100,000</td></tr>
+        </table>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Us</h1>
+        <p>Get in touch by submitting your details below.</p>
+        <form action="#" method="post">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Your Phone Number" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <section id="donate">
+        <h1>Donate</h1>
+        <p>Your donations help us make a difference. Donate any amount via PayPal or M-Pesa.</p>
+        <div class="donate-buttons">
+            <!-- PayPal Donate Button -->
+            <form action="https://www.paypal.com/donate" method="post" target="_top">
+                <input type="hidden" name="business" value="shareworldfoundation2024@gmail.com">
+                <input type="hidden" name="no_recurring" value="0">
+                <input type="hidden" name="currency_code" value="USD">
+                <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button">
+            </form>
+            <!-- M-Pesa -->
+            <div class="mpesa">
+                <p>For M-Pesa donations, send to: 0769242194</p>
+                <button onclick="alert('Send to 0769242194 via M-Pesa')">Donate via M-Pesa</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ShareWorld Foundation. All rights reserved.</p>
+    </footer>
+</body>
+</html>
